@@ -1,53 +1,93 @@
 # Ex.No.9 Exploration of Prompting Techniques for Video Generation
 
-# Date:
-# Reg. No.:
+### Date: 07-12-2026
+### Reg. No.: 212225040058
 
-# Aim:
-To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
-## Procedure:
-1.	Analyze the Generated Video:
-○	Examine the Video carefully, noting key elements such as:
-■	Objects/Subjects (e.g., people, animals, objects)
-■	Colors (e.g., dominant hues, contrasts)
-■	Textures (e.g., smooth, rough, glossy)
-■	Lighting (e.g., bright, dim, shadows)
-■	Background (e.g., outdoor, indoor, simple, detailed)
-■	Composition (e.g., focal points, perspective)
-■	Style (e.g., realistic, artistic, cartoonish)
-2.	Create the Basic Prompt:
-○	Write an initial, simple description of the Video. For example, if the Video shows a landscape, the prompt could be "A serene landscape with mountains and a river."
-3.	Refine the Prompt with More Detail:
-○	Add specific details such as colors, mood, and time of day. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, and a few trees along the shore."
-4.	Identify Style and Artistic Influences:
-○	If the Video has a particular style (e.g., impressionist painting, realistic photography, minimalistic), include that in the prompt. For example: "A serene landscape in the style of a watercolor painting with soft, blended colors."
-5.	Adjust and Fine-tune:
-○	Refine the prompt further by adding specific instructions about elements like textures, weather conditions, or any other distinctive features in the Video. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, a few trees along the shore, and soft, pastel tones in the clouds."
-6.	Generate the Video:
-○	Use the crafted prompt to generate the Video in a text-to-Video model (e.g., DALL·E, Stable Diffusion, MidJourney).
-7.	Compare the Generated Video with the Original:
-○	Assess how closely the generated Video matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
-Tools/LLMs for Video Generation:
-●	DALL·E (by OpenAI): A text-to-Video generation tool capable of creating detailed Videos from textual prompts.
-○	Website: DALL·E
-●	Stable Diffusion: An open-source model for generating Videos from text prompts, known for its flexibility and customizable outputs.
-○	Website: Stable Diffusion
-●	MidJourney: A popular AI tool for generating visually striking and creative Videos based on text descriptions.
-○	Website: MidJourney
+## Aim
+To show how text-to-video tools can reproduce an existing video when the prompt describes it precisely. I pick out the key elements of the original video (subjects, colors, textures, lighting, background, composition, style, and also motion and camera movement) and use them to generate a video as close as possible to the original.
 
-# Instructions:
-1.	Examine the Given Video: Study the Video to understand its key features—objects, colors, lighting, composition, and any stylistic choices.
-2.	Write the Basic Prompt: Start with a simple description of the primary elements in the Video (e.g., "A sunset over a mountain range").
-3.	Refine and Add Details: Improve the prompt by incorporating specifics like colors, shapes, textures, and style (e.g., "A sunset over purple mountains, with a golden sky and a calm river flowing through the valley").
-4.	Use the Selected Tool: Choose an Video generation model (e.g., DALL·E, Stable Diffusion, or MidJourney) and input the refined prompt.
-5.	Iterate and Adjust: If the initial result isn't quite right, adjust the prompt further based on the differences observed between the generated and original Video.
-6.	Save and Document: Save the generated Video and document your prompt alongside any observations on how the output compares to the original.
+## Tools Used
+- Runway Gen-3 / Google Veo / OpenAI Sora (any one text-to-video tool, used for generating the clips)
+- The tools listed in the manual (DALL·E, Stable Diffusion, Midjourney) are image tools, so I used one of the video tools above for this experiment
 
-# Deliverables:
-1.	The Original Video: Provided Video for reference.
-2.	The Final Generated Video: The Video created using your refined prompt.
-3.	Prompts Used: The text prompts created during the experiment.
-4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
+**Video chosen:** a 10 second clip of a *sunset over a mountain valley with a river, with slow-moving clouds and a gently drifting camera.*
 
-## Conclusion:
-By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
+---
+
+## 1. Analysis of the original video
+
+**Original video:** *(insert video file / link here)*
+
+| Element | What I observed |
+|---|---|
+| Subject | Mountain range, a winding river, a few pine trees, clouds |
+| Colors | Golden-orange sky fading to pink and purple, dark blue-purple mountains |
+| Textures | Smooth glassy water with small ripples, soft wispy clouds, rocky slopes |
+| Lighting | Low sun near the horizon, warm backlight, light reflecting on the river |
+| Background | Layered distant mountains in haze |
+| Composition | River leading from the bottom towards the sun, mountains in the middle, sky in the top third |
+| Motion | Clouds drifting slowly left to right, small ripples on the water, leaves moving slightly in the breeze |
+| Camera | Slow forward drone-style push-in, steady, no shaking |
+| Duration / format | About 10 seconds, 16:9, 24 fps |
+| Audio | Soft wind and gentle ambient music (optional) |
+| Style | Realistic, cinematic nature footage |
+
+---
+
+## 2. Prompts used
+
+**Prompt 1: Basic**
+> A sunset over a mountain range with a river.
+
+**Prompt 2: Added details (colors, mood, time of day)**
+> A sunset over dark purple mountains with a golden-orange sky, and a calm river in the valley reflecting the sky, with a few pine trees along the shore.
+
+**Prompt 3: Style and motion added**
+> A cinematic, realistic nature video of a sunset over dark purple mountains. Golden-orange sky fading to pink and purple. A calm river in the valley reflects the sky with small ripples. Clouds drift slowly across the sky. Pine trees sway gently in the breeze. Smooth, slow camera movement.
+
+**Prompt 4: Final, fine-tuned**
+> A 10 second cinematic, photorealistic drone-style shot at sunset in 16:9. The camera slowly moves forward at a steady pace, low above a winding river that starts at the bottom centre and leads towards the horizon. The river has a glassy surface with small gentle ripples reflecting a golden-orange sky. Layered dark purple mountains fade into haze in the distance. A few pine trees on the right shore sway slightly in the wind. Soft pastel pink and purple wispy clouds drift slowly from left to right. The sun sits low just above the mountains, giving warm backlight. No people, no text, no sudden camera shake. Calm and peaceful mood, natural colors, soft ambient wind sound.
+
+---
+
+## 3. Final generated video
+**Final generated video:** *(insert generated video file / link for Prompt 4 here)*
+
+---
+
+## 4. Comparison report
+
+| Aspect | Prompt 1 | Prompt 2 | Prompt 3 | Prompt 4 (final) |
+|---|---|---|---|---|
+| Subject match | Mountains and river, different layout | Closer, trees added | Close | Very close |
+| Colors | Generic orange | Better, weak purple | Good | Very close to the original |
+| Lighting | Flat | Warm | Warm with reflection | Warm backlight and reflection visible |
+| Motion | Almost still or random movement | Slight movement | Clouds and water moving | Clouds, water and trees moving as in the original |
+| Camera movement | Fixed or random zoom | Fixed | Slow movement | Steady forward movement |
+| Composition | Random | Random | River not leading the eye | River leads towards the sun |
+| Style | Looked animated | Mixed | Cinematic | Cinematic and realistic |
+| Overall closeness | Low | Medium | Good | High |
+
+**Similarities:** subject, color palette, mood, the reflection on the river and the slow camera movement.
+**Differences:** exact cloud shapes, the shape of the mountain outline, and the speed of the ripples were slightly different. Some small flickering appeared on the water in a few frames.
+
+**Adjustments made to the prompt:**
+1. Prompt 2: added colors and objects.
+2. Prompt 3: added the style word ("cinematic, realistic") and what moves in the scene.
+3. Prompt 4: added the camera movement, duration, aspect ratio, exact object positions, and a "no people, no text, no shake" line to avoid unwanted things.
+
+---
+
+## 5. Observations
+- Video prompts need everything an image prompt has, plus **motion, camera movement and duration**. Without these the model just guesses and often produces a nearly still picture.
+- Saying *what* moves and *how* (for example "clouds drift slowly left to right") worked better than just saying "dynamic" or "lively".
+- Describing the camera in simple terms (slow forward push-in, drone shot, steady) gave smoother results.
+- A negative line ("no people, no text, no camera shake") reduced unwanted objects and jitter.
+- Small details such as the exact look of clouds or individual trees cannot be copied exactly, and tiny flickers can appear between frames.
+- Changing only one thing per attempt made it easier to see what each change did, and it also saved generation credits, since video generation is slow and limited.
+
+## 6. Conclusion
+By using detailed and well-crafted prompts, text-to-video models can reproduce a video quite closely. The quality of the generated video depends on how accurately the prompt describes the key elements of the original, including motion and camera movement. This experiment showed that refining and repeating the prompt gives better results than a single attempt. With practice, these tools can generate videos that closely match real-world footage, which is useful for creative and practical work.
+
+## Result
+The prompts for the video were written and refined, and the corresponding video was generated successfully.
